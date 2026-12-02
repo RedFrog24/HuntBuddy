@@ -2,6 +2,16 @@
 -- Created by: RedFrog
 -- Original creation date: 03/23/2024
 -- Version controlled by `version` below (single source of truth - drives window title).
+-- 2.46:   Zone data only - no code change in this file beyond the version. zones.lua 3.32-FoF adds
+--         the seven Favors of Fortune zones (EQ's 33rd expansion, Live 2026-12-01): Amaranth,
+--         Plane of Love; Emberheart, Plane of Desire; Avarice, Plane of Greed; Bedlam, Plane of
+--         Madness; Serendyl, Plane of Luck; Averness, Plane of Guile; and the Butcherblock
+--         Mountains revamp, which is a second row beside the Classic zone of the same display
+--         name rather than a replacement. 554 -> 561 zones: nothing removed, and no existing zone
+--         changed expansion. NO LEVEL RANGES yet - PEQ has no spawn rows for a day-old Live
+--         expansion and none were estimated, so they show "--" exactly as every post-PEQ
+--         expansion did before its own data pass. The Help tab footer reports the zone data
+--         version, so a user can say which copy they have.
 -- 2.45:   Two defensive changes from the pre-release review. NO behaviour change on any data this
 --         project can currently produce - both were written up as live bugs first and that was
 --         wrong, because zones.lua builds every row through one constructor that defaults every
@@ -156,7 +166,7 @@ local ImGui = require('ImGui')
 local Icons = require('mq.ICONS')
 local zones = require('huntbuddy.zones')
 
-local version = "2.45"
+local version = "2.46"
 
 --========================
 -- Header icon centering

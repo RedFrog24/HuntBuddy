@@ -1,6 +1,11 @@
 # Keep everything users don't need out of the release zip (git archive honors export-ignore).
 # Users get exactly: huntbuddy/init.lua + huntbuddy/zones.lua - no assets, this script has none.
-# README.md stays TRACKED (it syncs to the RG resource Overview on each release) but does not ship.
+# README.md stays TRACKED because it is the GitHub landing page, but does not ship in the zip.
+# It is NOT synced to the RedGuides Overview - that page is hand-written with images and BBCode
+# that GitHub markdown cannot express, so a sync would overwrite it with a plainer copy every
+# release. The publish workflow deliberately passes no `description` input; see the comment there.
+# (This line claimed the opposite until 2.46. The workflow was always correct - only this was wrong,
+# which is worse than a missing note, because it invites someone to "fix" the workflow to match.)
 .github export-ignore
 .gitignore export-ignore
 .gitattributes export-ignore
