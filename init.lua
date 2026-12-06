@@ -2,6 +2,25 @@
 -- Created by: RedFrog
 -- Original creation date: 03/23/2024
 -- Version controlled by `version` below (single source of truth - drives window title).
+-- Changelog:
+-- 2.47:   The six Favors of Fortune planes now carry a level range: 127-131. Measured five days
+--         after the 12-01 launch, counting ordinary spawns only. 127 is the lowest level seen
+--         anywhere in the expansion and 131 the highest ordinary spawn, so it is the measured
+--         envelope rather than an estimate - and it sits correctly against Shattering of Ro at
+--         128-130, where a 125 floor would have put the newest expansion below the one before it.
+--         Quest NPCs reach 134 and are deliberately left out: the level slider takes its top from
+--         the highest range plus ten, so admitting one quest NPC would stretch it to 144 and
+--         describe all six zones as huntable to 134.
+--         Serendyl, Plane of Luck carries the expansion's range rather than its own - it is the
+--         one plane with no NPC data anywhere yet, and its row in the zone data says so. The
+--         Butcherblock Mountains revamp still has no range: it is a second row beside the Classic
+--         zone of the same name rather than one of the six new planes, so the classic levels would
+--         be flatly wrong for it.
+--         Also in this zone data (3.33-FoF), and called out because four displayed ranges change:
+--         refreshed source data brought four Shattering of Ro ceilings down by one - Labyrinth of
+--         Spite 131 to 130 (its sample grew from 49 NPCs to 52), Ruined Relic 130 to 129, Scarred
+--         Grove 129 to 128, The Vortex 131 to 130. Nothing was removed, no zone changed expansion,
+--         and the count is 561 either way.
 -- 2.46:   Zone data only - no code change in this file beyond the version. zones.lua 3.32-FoF adds
 --         the seven Favors of Fortune zones (EQ's 33rd expansion, Live 2026-12-01): Amaranth,
 --         Plane of Love; Emberheart, Plane of Desire; Avarice, Plane of Greed; Bedlam, Plane of
@@ -166,7 +185,7 @@ local ImGui = require('ImGui')
 local Icons = require('mq.ICONS')
 local zones = require('huntbuddy.zones')
 
-local version = "2.46"
+local version = "2.47"
 
 --========================
 -- Header icon centering
