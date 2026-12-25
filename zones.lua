@@ -94,7 +94,7 @@
 
 local zones = {}
 
-zones.dataVersion = "3.33-FoF"
+zones.dataVersion = "3.34-FoF"
 zones.expansionOrder = { ["Classic"] = 1, ["RoK"] = 2, ["Velious"] = 3, ["Luclin"] = 4, ["PoP"] = 5, ["LoY"] = 6, ["LDoN"] = 7, ["GoD"] = 8, ["OoW"] = 9, ["DoN"] = 10, ["DoDh"] = 11, ["PoR"] = 12, ["TSS"] = 13, ["TBS"] = 14, ["SoF"] = 15, ["SoD"] = 16, ["UF"] = 17, ["HoT"] = 18, ["VoA"] = 19, ["RoF"] = 20, ["CotF"] = 21, ["TDS"] = 22, ["TBM"] = 23, ["EoK"] = 24, ["RoS"] = 25, ["TBL"] = 26, ["ToV"] = 27, ["CoV"] = 28, ["ToL"] = 29, ["NoS"] = 30, ["LS"] = 31, ["TOB"] = 32, ["SoR"] = 33, ["FoF"] = 34, ["Live"] = 999 }
 zones.expansionList  = { "Classic", "RoK", "Velious", "Luclin", "PoP", "LoY", "LDoN", "GoD", "OoW", "DoN", "DoDh", "PoR", "TSS", "TBS", "SoF", "SoD", "UF", "HoT", "VoA", "RoF", "CotF", "TDS", "TBM", "EoK", "RoS", "TBL", "ToV", "CoV", "ToL", "NoS", "LS", "TOB", "SoR", "FoF", "Live" }
 
@@ -812,13 +812,13 @@ add{ short="vortex", name="The Vortex", min=128, max=130 }  -- Alla: 24 NPCs
 --===== FoF : 7 zones =====
 exp = "FoF"
 
-add{ short="polove", name="Amaranth, Plane of Love", min=127, max=131 }  -- levels: FoF expansion-wide 127-131, measured 2026-12-06
-add{ short="pogreed", name="Avarice, Plane of Greed", min=127, max=131 }  -- levels: FoF expansion-wide 127-131, measured 2026-12-06
-add{ short="poguile", name="Averness, Plane of Guile", min=127, max=131 }  -- levels: FoF expansion-wide 127-131, measured 2026-12-06
-add{ short="pomad", name="Bedlam, Plane of Madness", min=127, max=131 }  -- levels: FoF expansion-wide 127-131, measured 2026-12-06
+add{ short="polove", name="Amaranth, Plane of Love", min=127, max=128 }  -- Alla: 73 NPCs
+add{ short="pogreed", name="Avarice, Plane of Greed", min=128, max=130 }  -- Alla: 80 NPCs
+add{ short="poguile", name="Averness, Plane of Guile", min=129, max=130 }  -- Alla: 26 NPCs
+add{ short="pomad", name="Bedlam, Plane of Madness", min=129, max=130 }  -- Alla: 28 NPCs
 add{ short="butcherblocktwo", name="Butcherblock Mountains", cat="nodata" }  -- no spawn data
-add{ short="podesire", name="Emberheart, Plane of Desire", min=127, max=131 }  -- levels: FoF expansion-wide 127-131, measured 2026-12-06
-add{ short="poluck", name="Serendyl, Plane of Luck", min=127, max=131 }  -- levels: FoF expansion-wide 127-131; no per-zone NPC data for this one
+add{ short="podesire", name="Emberheart, Plane of Desire", min=128, max=128 }  -- Alla: 26 NPCs
+add{ short="poluck", name="Serendyl, Plane of Luck", min=128, max=130 }  -- Alla: 30 NPCs
 
 zones.hotPoolVerified = "2026-09-05"
 zones.hotPool = {

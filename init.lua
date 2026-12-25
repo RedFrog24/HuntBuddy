@@ -3,6 +3,21 @@
 -- Original creation date: 03/23/2024
 -- Version controlled by `version` below (single source of truth - drives window title).
 -- Changelog:
+-- 2.48:   Corrects the level ranges the six Favors of Fortune planes were given in 2.47. They
+--         were all shown as 127-131, taken from a hand count of a wiki's name-search results -
+--         27 entries across five of the zones, and nothing at all for Serendyl. A proper
+--         per-zone capture of 263 creatures covering all six, Serendyl included, was already
+--         cached beside the zone-data build tool and was simply never read. The real ranges are
+--         per zone, and no ordinary creature in the expansion reaches 131:
+--           Amaranth, Plane of Love       127-128     Bedlam, Plane of Madness    129-130
+--           Emberheart, Plane of Desire   128         Serendyl, Plane of Luck     128-130
+--           Avarice, Plane of Greed       128-130     Averness, Plane of Guile    129-130
+--         Serendyl is no longer described as having no data of its own - it has 30 creatures
+--         recorded and sits in the middle of the pack. The level-131 ceiling 2.47 claimed came
+--         from entries that belong to other zones or are not ordinary spawns at all; the 134s
+--         are rares and stay excluded, which keeps the level slider from stretching to 144.
+--         Nothing else changed: still 561 zones, 34 expansions, and the Butcherblock Mountains
+--         revamp still carries no range because it is the revamp rather than a new plane.
 -- 2.47:   The six Favors of Fortune planes now carry a level range: 127-131. Measured five days
 --         after the 12-01 launch, counting ordinary spawns only. 127 is the lowest level seen
 --         anywhere in the expansion and 131 the highest ordinary spawn, so it is the measured
@@ -185,7 +200,7 @@ local ImGui = require('ImGui')
 local Icons = require('mq.ICONS')
 local zones = require('huntbuddy.zones')
 
-local version = "2.47"
+local version = "2.48"
 
 --========================
 -- Header icon centering
